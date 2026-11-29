@@ -1,6 +1,6 @@
 /*===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*
  *
- *  CoreGraphicsGeometry.h
+ *  CoreGraphicsRectangle.h
  *  core-graphics-framework
  *
  *  Created by Fang Ling on 2026/11/28.
@@ -16,8 +16,8 @@
  *
  *===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*/
 
-#ifndef CORE_GRAPHICS_GEOMETRY_H
-#define CORE_GRAPHICS_GEOMETRY_H
+#ifndef CORE_GRAPHICS_RECTANGLE_H
+#define CORE_GRAPHICS_RECTANGLE_H
 
 #include <CFramework/CFramework.h>
 
@@ -30,6 +30,8 @@
 C_ASSUME_NONNULL_BEGIN
 
 #if C_TARGET_OS_APPLE
+
+typedef CGRect CoreGraphicsRectangle;
 
 #define CoreGraphicsRectangleMake(x, y, width, height) CGRectMake(x, y, width, height)
 

@@ -21,7 +21,7 @@
 
 #include <CoreGraphicsFramework/OpaqueTypes/CoreGraphicsImage.h>
 
-#include <CoreGraphicsFramework/Reference/CoreGraphicsGeometry.h>
+#include <CoreGraphicsFramework/Reference/CoreGraphicsGeometry/CoreGraphicsRectangle.h>
 #include <CoreGraphicsFramework/Reference/CoreGraphicsGeometry/CoreGraphicsSize.h>
 
 #endif
