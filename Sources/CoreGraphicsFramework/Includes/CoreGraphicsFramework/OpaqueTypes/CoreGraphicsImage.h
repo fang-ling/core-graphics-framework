@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 typedef CGImageRef CoreGraphicsImage;
 
+#define CoreGraphicsImageGetHeight(image) CGImageGetHeight(image)
+
 #endif
 
 C_ASSUME_NONNULL_END
