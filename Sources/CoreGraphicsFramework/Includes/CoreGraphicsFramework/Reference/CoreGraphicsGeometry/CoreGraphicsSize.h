@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 typedef CGSize CoreGraphicsSize;
 
+#define CoreGraphicsSizeMake(width, height) CGSizeMake(width, height)
+
 #endif
 
 C_ASSUME_NONNULL_END
