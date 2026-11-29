@@ -33,6 +33,8 @@ C_ASSUME_NONNULL_BEGIN
 
 typedef CGRect CoreGraphicsRectangle;
 
+#define CoreGraphicsRectangleZero CGRectZero
+
 #define CoreGraphicsRectangleMake(x, y, width, height) CGRectMake(x, y, width, height)
 
 #endif
