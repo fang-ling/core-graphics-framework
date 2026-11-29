@@ -19,6 +19,8 @@
 #ifndef CORE_GRAPHICS_FRAMEWORK_H
 #define CORE_GRAPHICS_FRAMEWORK_H
 
+#include <CoreGraphicsFramework/OpaqueTypes/CoreGraphicsImage.h>
+
 #include <CoreGraphicsFramework/Reference/CoreGraphicsGeometry.h>
 #include <CoreGraphicsFramework/Reference/CoreGraphicsGeometry/CoreGraphicsSize.h>
 
