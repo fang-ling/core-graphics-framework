@@ -35,6 +35,8 @@ typedef CGSize CoreGraphicsSize;
 
 #define CoreGraphicsSizeMake(width, height) CGSizeMake(width, height)
 
+#define CoreGraphicsSizeEqualToSize(lhs, rhs) CGSizeEqualToSize(lhs, rhs)
+
 #endif
 
 C_ASSUME_NONNULL_END
